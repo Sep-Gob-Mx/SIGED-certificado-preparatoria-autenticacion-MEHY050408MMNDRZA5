@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MEHY050408MMNDRZA5
+MEHY050408MMNDRZA5
